@@ -6,7 +6,7 @@ extends RefCounted
 ## Telefonun dili Türkçeyse Türkçe, değilse İngilizce gösterilir.
 
 const URL: String = "https://kidolab-studio.github.io/linasfarm-legal/privacy-policy"
-const EMAIL: String = "emirsalihgumruk@gmail.com"
+const EMAIL: String = "kidolab.support@gmail.com"
 
 const TR: Dictionary = {
 	"title": "Gizlilik politikası",
